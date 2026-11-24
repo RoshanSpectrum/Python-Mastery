@@ -1,4 +1,4 @@
-# Day 02 — Python Data Types, Mutability & Memory Management
+# 02 — Python Data Types, Mutability & Memory Management
 
 > Understanding Python objects, references, mutability, copying, and slicing.
 
@@ -441,7 +441,5 @@ print(a)
        Shallow copy
        (for a list)
 ```
-
-**End of Day 02**
 
 *Understand objects. Track references. Know what changes and what doesn't.*
