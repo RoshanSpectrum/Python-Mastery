@@ -2,7 +2,7 @@
 
 ### A Practical Learning Journal | From Fundamentals to Advanced Python
 
-Welcome to **Python Mastery** — my personal Python learning repository.
+Welcome to **Python Mastery** - my personal Python learning repository.
 
 This repository documents my journey of learning Python, one concept at a time. It is a collection of practical notes, code examples, experiments, problem-solving approaches, and important technical observations gathered throughout my learning process.
 
