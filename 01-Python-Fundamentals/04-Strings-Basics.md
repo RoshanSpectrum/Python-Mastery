@@ -19,3 +19,42 @@ multiline string."""
 **Convention:** Double quotes("") are commonly preferred for consistency, but single and double quotes work equally well.
 
 Use triple quotes("""   """) for multiline strings.
+
+### Escape Sequences
+
+| Escape | Meaning |
+|---|---|
+| `\n` | New line |
+| `\t` | Tab |
+| `\\` | Literal backslash |
+| `\"` | Double quote |
+| `\'` | Single quote |
+
+```python
+text = "Hello\nPython"
+
+print(text)
+```
+
+Output:
+
+```text
+Hello
+Python
+```
+
+### Raw Strings
+
+Raw strings treat backslashes as literal characters rather than interpreting most escape sequences.
+
+```python
+normal = "Hello\tPython"
+raw = r"Hello\tPython"
+
+print(normal)  # Hello    Python
+print(raw)     # Hello\tPython
+```
+
+**Use case:** Raw strings are useful for file paths and regular expressions.
+
+**Note:** A raw string cannot end with an odd number of backslashes.
