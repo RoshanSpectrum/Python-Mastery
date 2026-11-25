@@ -1,4 +1,4 @@
-# 02 — Python Data Types, Mutability & Memory Management
+# 02 - Python Data Types, Mutability & Memory Management
 
 > Understanding Python objects, references, mutability, copying, and slicing.
 
