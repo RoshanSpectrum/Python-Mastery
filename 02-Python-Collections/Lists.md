@@ -171,3 +171,91 @@ Iteration is useful for:
 
 ---
 
+## List Index Assignment vs Slice Assignment
+
+This is an important observation when working with mutable sequences.
+
+### A. Index Assignment
+
+```python
+numbers = [10, 20, 30]
+
+numbers[1] = 100
+
+print(numbers)
+# [10, 100, 30]
+```
+
+Index assignment replaces one element with one object.
+
+### B. Slice Assignment
+
+```python
+numbers = [10, 20, 30]
+
+numbers[1:2] = [100, 200]
+
+print(numbers)
+# [10, 100, 200, 30]
+```
+
+Here, one selected element is replaced by two elements.
+
+### Why Does Slice Assignment Behave Differently?
+
+```python
+numbers = [10, 20, 30]
+
+numbers[1:2] = "ABC"
+
+print(numbers)
+# [10, 'A', 'B', 'C', 30]
+```
+
+The explanation:
+
+1. `"ABC"` is a string.
+2. Strings are iterable.
+3. Slice assignment accepts an iterable of replacement elements.
+4. Python inserts the characters individually into the list.
+
+### Replacing the Entire Element
+
+```python
+numbers = [10, 20, 30]
+
+numbers[1:2] = ["ABC"]
+
+print(numbers)
+# [10, 'ABC', 30]
+```
+
+The replacement list contains one element, so the slice is replaced with one element.
+
+### Slice Assignment Can Change List Length
+
+```python
+numbers = [10, 20, 30]
+
+numbers[1:2] = [100, 200, 300]
+
+print(numbers)
+# [10, 100, 200, 300, 30]
+```
+
+Replacing one element with three elements increases the list length.
+
+```python
+numbers[1:2] = []
+
+print(numbers)
+# [10, 300, 30]
+```
+
+An empty replacement iterable deletes the selected slice.
+
+**Note:** Slice assignment can replace, expand, or delete elements. Unlike ordinary index assignment, the replacement length does not have to match the selected slice length.
+
+---
+
+
