@@ -258,4 +258,37 @@ An empty replacement iterable deletes the selected slice.
 
 ---
 
+## Strings vs Lists — Quick Comparison
 
+| Feature | String (`str`) | List (`list`) |
+|---|---|---|
+| Represents | Text | Collection of elements |
+| Mutable | No | Yes |
+| Ordered | Yes | Yes |
+| Allows duplicates | Yes | Yes |
+| Indexing | Yes | Yes |
+| Slicing | Yes | Yes |
+| Iteration | Yes | Yes |
+| Direct element modification | No | Yes |
+| Slice result | New string | New shallow list |
+
+---
+
+## Imp Points
+
+1. Strings are immutable sequences of Unicode characters.
+2. Lists are ordered, mutable collections that allow duplicates.
+3. `len()` returns the number of elements in a collection.
+4. `in` checks whether an element exists in a collection.
+5. Strings support indexing, slicing, and iteration.
+6. `split()` converts a string into a list.
+7. `join()` combines iterable strings using a separator.
+8. `append()` adds one object; `extend()` adds elements from an iterable.
+9. `remove()` deletes by value; `pop()` removes and returns an element.
+10. List slicing creates a shallow copy.
+11. Index assignment replaces one element.
+12. Slice assignment accepts an iterable and can change the list's length.
+13. Strings are iterable, which explains character-wise slice assignment.
+14. Lists can contain mixed data types and nested collections.
+
+---
