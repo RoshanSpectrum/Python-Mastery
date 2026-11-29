@@ -49,7 +49,7 @@ The function accepts different objects, provided they support the operation bein
 
 ---
 
-## 6. Golden Notes
+## 6. Notes
 
 - `def` is used to define a function.
 - A function executes when it is called.
